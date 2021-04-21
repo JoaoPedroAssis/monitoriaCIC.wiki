@@ -24,9 +24,9 @@ Para o projeto temos a seguinte equipe de produção
 
 ## Funcionalidades
 As seguintes funcionalidades foram desenvolvidades pela equipe:
-- [x] Criação dos testes de formulário de monitoria
+- [x] Criação dos testes de formulário de monitoria - 3 pontos
   - Dupla: Bruna e Matheus Augusto
-- [x] Criação dos testes para visualização de inscrição de monitoria
+- [x] Criação dos testes para visualização de inscrição de monitoria - 3 pontos
   - Dupla: Gianlucas e Ricardo
 
 ## Funcinalidades Futuras
