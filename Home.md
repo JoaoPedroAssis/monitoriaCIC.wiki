@@ -13,8 +13,8 @@ Data Finalização: 22 de abril de 2021
 ## Escopo Do Projeto
 Do projeto, encontramos as seguintes issues durante a criação do formulário para inscrição na monitoria:
 
-1. Como aluno, não há campo onde adicionar IRA e Menção
-2. Como aluno, não há campo onde anexar o Histórico do Curso
+1. Como aluno, gostaria de adicionar meu IRA e Menção para melhor representar meu desempenho no curso
+2. Como aluno, gostaria de anexar o Histórico do Curso para poder comprovar meu IRA e Menção obtidos
 
 ## Papéis
 Para o projeto temos a seguinte equipe de produção
