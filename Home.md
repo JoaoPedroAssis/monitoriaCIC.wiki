@@ -1,7 +1,7 @@
 # Monitoria CIC - Sprint #1
 Número sprint: 1 \
 Data Início: 14 de abril de 2021 \
-Data Início: 17 de abril de 2021
+Data Finalização: 22 de abril de 2021
 
 ## Integrantes
 - Bruna Azambuja - 18/0014153
